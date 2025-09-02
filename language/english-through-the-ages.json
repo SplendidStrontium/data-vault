@@ -1,0 +1,981 @@
+{
+  "metadata": {
+    "title": "Through the Ages - Master Vocabulary Database",
+    "description": "Historical expressions and vocabulary for fantasy writing with immortal characters",
+    "created": "2025-09-01",
+    "version": "1.0",
+    "total_entries": 95
+  },
+  "eras": {
+    "Classical": "Ancient Greek/Roman phrases that entered English",
+    "Anglo-Saxon": "500-1100 CE, earliest English",
+    "Old English": "800-1100 CE, pre-Norman conquest",
+    "Middle English": "1200-1600 CE, post-Norman to early modern",
+    "Medieval": "1200-1500 CE, feudal period expressions",
+    "Tudor": "1500-1650 CE, Tudor dynasty era",
+    "Shakespearean": "1550-1650 CE, Elizabethan/Jacobean",
+    "Restoration": "1660-1750 CE, post-Cromwell period",
+    "Renaissance": "1600-1700 CE, philosophical/scientific revolution",
+    "Victorian": "1810-1920 CE, British Empire peak",
+    "Nautical": "1600-present, maritime expressions",
+    "American Colonial": "1740-1850 CE, early American settlements",
+    "American Frontier": "1840-1890 CE, westward expansion",
+    "American South": "1830-present, Southern dialectal expressions",
+    "American 1800s": "1830-1900 CE, 19th century American",
+    "1920s": "1920-1930 CE, Jazz Age slang",
+    "WWII British": "1940-1950 CE, wartime British expressions",
+    "NYC Modern": "1900-1992 CE, 20th century NYC expressions"
+  },
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "Zounds!",
+      "era": "Shakespearean (1580-1650)",
+      "type": "oath",
+      "definition": "A mild oath expressing surprise or indignation. Contraction of 'God's wounds.'",
+      "example": "Zounds! The dragon has returned to plague our village!",
+      "tags": ["surprise", "mild_oath", "religious_origin"],
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "word": "Gone for a Burton",
+      "era": "WWII British (1940-1950)",
+      "type": "idiom",
+      "definition": "RAF slang meaning 'missing in action' or 'dead,' originally referring to Burton ale.",
+      "example": "Poor Jenkins went for a Burton over the Channel last week.",
+      "tags": ["military", "death", "british_slang"],
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "word": "Hornswoggle",
+      "era": "American Frontier (1850-1890)",
+      "type": "verb",
+      "definition": "To deceive or trick someone, especially in a playful or clever way.",
+      "example": "That merchant tried to hornswoggle me with his false gemstones.",
+      "tags": ["deception", "american", "humor"],
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "word": "Prithee",
+      "era": "Shakespearean (1550-1650)",
+      "type": "interjection",
+      "definition": "Please; I pray thee. A polite request or entreaty.",
+      "example": "Prithee, tell me where the ancient tome lies hidden.",
+      "tags": ["politeness", "formal", "request"],
+      "status": "active"
+    },
+    {
+      "id": 5,
+      "word": "Not cricket",
+      "era": "Victorian (1850-1920)",
+      "type": "idiom",
+      "definition": "Not fair, proper, or acceptable behavior according to established rules.",
+      "example": "Attacking during parley? That's simply not cricket, old chap.",
+      "tags": ["fairness", "british", "sports_origin"],
+      "status": "active"
+    },
+    {
+      "id": 6,
+      "word": "Absquatulate",
+      "era": "American 1800s (1830-1860)",
+      "type": "verb",
+      "definition": "To leave quickly or abruptly; to decamp. A humorous mock-Latin creation.",
+      "example": "The thieves absquatulated before the town guard arrived.",
+      "tags": ["departure", "humor", "mock_latin"],
+      "status": "inactive"
+    },
+    {
+      "id": 7,
+      "word": "Balderdash",
+      "era": "Victorian (1670-present)",
+      "type": "noun",
+      "definition": "Nonsense; foolish talk or ideas.",
+      "example": "Your theory about dragons being mere illusions is pure balderdash!",
+      "tags": ["dismissal", "nonsense", "british"],
+      "status": "active"
+    },
+    {
+      "id": 8,
+      "word": "By the rood",
+      "era": "Medieval (1200-1500)",
+      "type": "oath",
+      "definition": "A mild oath referring to the crucifix. Expression of surprise or emphasis.",
+      "example": "By the rood, I've never seen such powerful magic!",
+      "tags": ["religious", "surprise", "medieval"],
+      "status": "active"
+    },
+    {
+      "id": 9,
+      "word": "Kerfuffle",
+      "era": "Victorian (1810-present)",
+      "type": "noun",
+      "definition": "A commotion or fuss, especially one caused by conflicting views.",
+      "example": "What a kerfuffle arose when the Council discovered the prophecy!",
+      "tags": ["commotion", "british", "conflict"],
+      "status": "active"
+    },
+    {
+      "id": 10,
+      "word": "Three sheets to the wind",
+      "era": "Nautical (1800-present)",
+      "type": "idiom",
+      "definition": "Very drunk. From sailing: loose ropes make a ship unstable.",
+      "example": "The tavern keeper was three sheets to the wind after the victory celebration.",
+      "tags": ["nautical", "intoxication", "metaphor"],
+      "status": "active"
+    },
+    {
+      "id": 11,
+      "word": "Bee's knees",
+      "era": "1920s (1920-1930)",
+      "type": "idiom",
+      "definition": "Something excellent or outstanding. Part of 1920s slang trend.",
+      "example": "That new enchantment is the bee's knees!",
+      "tags": ["excellence", "1920s_slang", "positive"],
+      "status": "inactive"
+    },
+    {
+      "id": 12,
+      "word": "Ornery",
+      "era": "American Frontier (1840-present)",
+      "type": "adjective",
+      "definition": "Bad-tempered and combative; difficult to deal with.",
+      "example": "The old dragon was feeling particularly ornery that morning.",
+      "tags": ["temperament", "american", "negative_trait"],
+      "status": "inactive"
+    },
+    {
+      "id": 13,
+      "word": "Bodacious",
+      "era": "American South (1830-present)",
+      "type": "adjective",
+      "definition": "Remarkable or impressive; audacious in style.",
+      "example": "She displayed bodacious courage facing the demon lord.",
+      "tags": ["impressive", "southern", "positive_trait"],
+      "status": "inactive"
+    },
+    {
+      "id": 14,
+      "word": "A pox on both your houses",
+      "era": "Shakespearean (1590-1650)",
+      "type": "curse",
+      "definition": "A curse wishing plague on feuding parties. From Romeo and Juliet.",
+      "example": "A pox on both your houses - your feud endangers the realm!",
+      "tags": ["curse", "shakespeare", "anger"],
+      "status": "active"
+    },
+    {
+      "id": 15,
+      "word": "Grammercy",
+      "era": "Medieval (1300-1600)",
+      "type": "interjection",
+      "definition": "Thank you; an expression of gratitude from Old French 'grand merci.'",
+      "example": "Grammercy for your aid in battle, noble knight.",
+      "tags": ["gratitude", "courtly", "french_origin"],
+      "status": "active"
+    },
+    {
+      "id": 16,
+      "word": "Welladay",
+      "era": "Medieval (1300-1700)",
+      "type": "interjection",
+      "definition": "An exclamation of sorrow or regret; alas.",
+      "example": "Welladay! The kingdom falls to shadow.",
+      "tags": ["sorrow", "regret", "medieval"],
+      "status": "active"
+    },
+    {
+      "id": 17,
+      "word": "By hook or by crook",
+      "era": "Medieval (1300-present)",
+      "type": "idiom",
+      "definition": "By any means necessary. Originally about gathering firewood legally.",
+      "example": "We'll retrieve the artifact by hook or by crook.",
+      "tags": ["determination", "persistence", "medieval"],
+      "status": "active"
+    },
+    {
+      "id": 18,
+      "word": "Tempus fugit",
+      "era": "Classical (Ancient-present)",
+      "type": "phrase",
+      "definition": "Time flies. A reminder of the swift passage of time.",
+      "example": "Tempus fugit - even for immortals, moments are precious.",
+      "tags": ["time", "philosophy", "latin"],
+      "status": "active"
+    },
+    {
+      "id": 19,
+      "word": "Memento mori",
+      "era": "Classical (Ancient-present)",
+      "type": "phrase",
+      "definition": "Remember you must die. A reminder of mortality.",
+      "example": "The skull served as a memento mori to the overconfident wizard.",
+      "tags": ["mortality", "philosophy", "latin", "ironic_for_immortals"],
+      "status": "active"
+    },
+    {
+      "id": 20,
+      "word": "Wyrd",
+      "era": "Anglo-Saxon (500-1100)",
+      "type": "noun",
+      "definition": "Fate or destiny, especially as predetermined. The Anglo-Saxon concept of inevitable fate.",
+      "example": "The wyrd of kings is written in the stars themselves.",
+      "tags": ["fate", "destiny", "anglo_saxon", "ancient"],
+      "status": "active"
+    },
+    {
+      "id": 21,
+      "word": "Carpe diem",
+      "era": "Classical (Ancient-present)",
+      "type": "phrase",
+      "definition": "Seize the day. Embrace the present moment without concern for the future.",
+      "example": "Carpe diem, young knight - tomorrow's battle may be our last.",
+      "tags": ["time", "philosophy", "latin", "motivation"],
+      "status": "active"
+    },
+    {
+      "id": 22,
+      "word": "Sine qua non",
+      "era": "Classical (Ancient-present)",
+      "type": "phrase",
+      "definition": "An absolutely essential element; something without which nothing is possible.",
+      "example": "Trust is the sine qua non of any alliance between realms.",
+      "tags": ["essential", "latin", "formal"],
+      "status": "active"
+    },
+    {
+      "id": 23,
+      "word": "Achilles' heel",
+      "era": "Classical (Ancient-present)",
+      "type": "idiom",
+      "definition": "A fatal weakness or vulnerable point, despite overall strength.",
+      "example": "Magic was the demon lord's Achilles' heel.",
+      "tags": ["weakness", "mythology", "greek"],
+      "status": "active"
+    },
+    {
+      "id": 24,
+      "word": "Crossing the Rubicon",
+      "era": "Classical (Ancient-present)",
+      "type": "idiom",
+      "definition": "Passing a point of no return; making an irreversible decision.",
+      "example": "Declaring war on the Shadow Court was crossing the Rubicon.",
+      "tags": ["decision", "point_of_no_return", "roman"],
+      "status": "active"
+    },
+    {
+      "id": 25,
+      "word": "Hwaet",
+      "era": "Old English (450-1100)",
+      "type": "interjection",
+      "definition": "Listen! Behold! An attention-grabbing opening used in Anglo-Saxon poetry.",
+      "example": "Hwaet! Hear now the tale of the Dragonslayer's quest!",
+      "tags": ["attention", "storytelling", "beowulf", "ancient"],
+      "status": "active"
+    },
+    {
+      "id": 26,
+      "word": "Mayhap",
+      "era": "Middle English (1300-1600)",
+      "type": "adverb",
+      "definition": "Perhaps; maybe. A contraction of 'it may hap.'",
+      "example": "Mayhap the prophecy speaks of another chosen one.",
+      "tags": ["uncertainty", "possibility", "archaic"],
+      "status": "active"
+    },
+    {
+      "id": 27,
+      "word": "Marry",
+      "era": "Middle English (1200-1650)",
+      "type": "interjection",
+      "definition": "Indeed! A mild oath or expression of surprise (from 'By the Virgin Mary').",
+      "example": "Marry, 'tis a strange sight to see the dead rise again!",
+      "tags": ["surprise", "mild_oath", "religious_origin"],
+      "status": "active"
+    },
+    {
+      "id": 28,
+      "word": "Forsooth",
+      "era": "Middle English (1200-1650)",
+      "type": "adverb",
+      "definition": "In truth; indeed. Used to emphasize the truth of a statement.",
+      "example": "Forsooth, the wizard's power grows beyond all measure.",
+      "tags": ["truth", "emphasis", "formal"],
+      "status": "active"
+    },
+    {
+      "id": 29,
+      "word": "Alack",
+      "era": "Middle English (1200-1700)",
+      "type": "interjection",
+      "definition": "An exclamation of regret, sorrow, or alarm. 'Alas' with emphasis.",
+      "example": "Alack! The sacred seal has been broken!",
+      "tags": ["sorrow", "regret", "alarm"],
+      "status": "active"
+    },
+    {
+      "id": 30,
+      "word": "Anon",
+      "era": "Middle English (1200-1650)",
+      "type": "adverb",
+      "definition": "Soon; presently; at another time.",
+      "example": "I shall return anon with news from the capital.",
+      "tags": ["time", "soon", "formal"],
+      "status": "active"
+    },
+    {
+      "id": 31,
+      "word": "Certes",
+      "era": "Middle English (1300-1600)",
+      "type": "adverb",
+      "definition": "Certainly; assuredly. From Old French 'certes.'",
+      "example": "Certes, the ancient magic still flows through these stones.",
+      "tags": ["certainty", "french_origin", "formal"],
+      "status": "active"
+    },
+    {
+      "id": 32,
+      "word": "Trojan horse",
+      "era": "Classical (Ancient-present)",
+      "type": "idiom",
+      "definition": "A deceptive gift or strategy that conceals hostile intent.",
+      "example": "The peace treaty was a Trojan horse hiding their true invasion plans.",
+      "tags": ["deception", "strategy", "greek_mythology"],
+      "status": "active"
+    },
+    {
+      "id": 33,
+      "word": "Pandora's box",
+      "era": "Classical (Ancient-present)",
+      "type": "idiom",
+      "definition": "An action that unleashes many unforeseen troubles or complications.",
+      "example": "Opening that ancient vault was like opening Pandora's box.",
+      "tags": ["consequences", "trouble", "greek_mythology"],
+      "status": "active"
+    },
+    {
+      "id": 34,
+      "word": "Begging the question",
+      "era": "Classical (Ancient-present)",
+      "type": "idiom",
+      "definition": "A logical fallacy where the conclusion is assumed in the premise (not 'raising the question').",
+      "example": "To say magic is evil because it's wicked is begging the question.",
+      "tags": ["logic", "fallacy", "philosophy"],
+      "status": "active"
+    },
+    {
+      "id": 35,
+      "word": "Tabula rasa",
+      "era": "Classical (Ancient-present)",
+      "type": "phrase",
+      "definition": "Blank slate. The idea that understanding comes from experience, not innate knowledge.",
+      "example": "Each new apprentice arrives as a tabula rasa for magical instruction.",
+      "tags": ["learning", "philosophy", "latin", "blank_slate"],
+      "status": "active"
+    },
+    {
+      "id": 36,
+      "word": "Deus ex machina",
+      "era": "Classical (Ancient-present)",
+      "type": "phrase",
+      "definition": "An unexpected intervention that resolves a difficult situation. 'God from the machine.'",
+      "example": "The ancient spirits' arrival was a deus ex machina that saved the city.",
+      "tags": ["intervention", "resolution", "latin", "literary"],
+      "status": "active"
+    },
+    {
+      "id": 37,
+      "word": "Cogito ergo sum",
+      "era": "Renaissance (1637-present)",
+      "type": "phrase",
+      "definition": "I think, therefore I am. Descartes' proof of existence through thought.",
+      "example": "Even in this realm of dreams, cogito ergo sum - my consciousness proves my reality.",
+      "tags": ["philosophy", "existence", "latin", "descartes"],
+      "status": "active"
+    },
+    {
+      "id": 38,
+      "word": "Loose cannon",
+      "era": "Nautical (1870-present)",
+      "type": "idiom",
+      "definition": "An unpredictable person who may cause damage. From unsecured ship cannons.",
+      "example": "The young mage is a loose cannon - powerful but uncontrolled.",
+      "tags": ["unpredictable", "dangerous", "nautical"],
+      "status": "active"
+    },
+    {
+      "id": 39,
+      "word": "Show your true colors",
+      "era": "Nautical (1700-present)",
+      "type": "idiom",
+      "definition": "Reveal your real character or allegiance. From naval flags identifying ships.",
+      "example": "The peace negotiations made the ambassador show his true colors.",
+      "tags": ["revelation", "character", "nautical", "flags"],
+      "status": "active"
+    },
+    {
+      "id": 40,
+      "word": "Cut and run",
+      "era": "Nautical (1700-present)",
+      "type": "idiom",
+      "definition": "To leave quickly, especially to escape danger. From cutting anchor rope to flee.",
+      "example": "When the demon horde appeared, it was time to cut and run.",
+      "tags": ["escape", "quick_departure", "nautical"],
+      "status": "active"
+    },
+    {
+      "id": 41,
+      "word": "Between the devil and the deep blue sea",
+      "era": "Nautical (1600-present)",
+      "type": "idiom",
+      "definition": "Caught between two equally undesirable alternatives.",
+      "example": "Choosing between the warring kingdoms left us between the devil and the deep blue sea.",
+      "tags": ["difficult_choice", "nautical", "dilemma"],
+      "status": "active"
+    },
+    {
+      "id": 42,
+      "word": "Batten down the hatches",
+      "era": "Nautical (1800-present)",
+      "type": "idiom",
+      "definition": "Prepare for difficult times ahead. From securing ship openings before storms.",
+      "example": "With war approaching, it's time to batten down the hatches.",
+      "tags": ["preparation", "nautical", "storms"],
+      "status": "active"
+    },
+    {
+      "id": 43,
+      "word": "Snollygoster",
+      "era": "American 1800s (1840-1900)",
+      "type": "noun",
+      "definition": "A shrewd, unprincipled person, especially a politician.",
+      "example": "That court advisor is nothing but a snollygoster seeking personal gain.",
+      "tags": ["politician", "unprincipled", "american", "humor"],
+      "status": "inactive"
+    },
+    {
+      "id": 44,
+      "word": "Bumfuzzle",
+      "era": "American South (1900-present)",
+      "type": "verb",
+      "definition": "To confuse or perplex someone completely.",
+      "example": "The ancient riddle completely bumfuzzled the scholars.",
+      "tags": ["confusion", "southern", "humor"],
+      "status": "inactive"
+    },
+    {
+      "id": 45,
+      "word": "Sockdolager",
+      "era": "American 1800s (1830-1900)",
+      "type": "noun",
+      "definition": "A decisive blow or finishing argument; something outstanding.",
+      "example": "His final spell was a real sockdolager that ended the duel.",
+      "tags": ["decisive", "outstanding", "american", "humor"],
+      "status": "inactive"
+    },
+    {
+      "id": 46,
+      "word": "Tarnal",
+      "era": "American Colonial (1740-1850)",
+      "type": "adjective",
+      "definition": "Confounded; damned. A euphemism for 'eternal' used as a mild oath.",
+      "example": "That tarnal beast keeps raiding our livestock!",
+      "tags": ["frustration", "colonial", "euphemism"],
+      "status": "inactive"
+    },
+    {
+      "id": 47,
+      "word": "Perchance",
+      "era": "Middle English (1300-1650)",
+      "type": "adverb",
+      "definition": "Perhaps; possibly; by chance.",
+      "example": "Perchance the old prophecies speak truth after all.",
+      "tags": ["possibility", "uncertainty", "formal"],
+      "status": "active"
+    },
+    {
+      "id": 48,
+      "word": "Methinks",
+      "era": "Middle English (1200-1650)",
+      "type": "verb",
+      "definition": "It seems to me; I think. 'Me' here is the dative case.",
+      "example": "Methinks the shadows grow longer with each passing day.",
+      "tags": ["opinion", "archaic_grammar", "contemplation"],
+      "status": "active"
+    },
+    {
+      "id": 49,
+      "word": "Soft you now",
+      "era": "Shakespearean (1590-1650)",
+      "type": "interjection",
+      "definition": "Wait a moment; hold on. A call for attention or pause.",
+      "example": "Soft you now! Do you hear that strange enchantment?",
+      "tags": ["attention", "pause", "formal"],
+      "status": "active"
+    },
+    {
+      "id": 50,
+      "word": "Marry come up",
+      "era": "Tudor (1500-1650)",
+      "type": "interjection",
+      "definition": "An expression of indignant surprise. 'How dare you!'",
+      "example": "Marry come up! You dare question the High Council's wisdom?",
+      "tags": ["indignation", "surprise", "formal"],
+      "status": "active"
+    },
+    {
+      "id": 51,
+      "word": "Gadzooks",
+      "era": "Restoration (1660-1750)",
+      "type": "oath",
+      "definition": "A mild oath expressing surprise. Contraction of 'God's hooks' (the nails of the cross).",
+      "example": "Gadzooks! The treasure vault has been completely emptied!",
+      "tags": ["surprise", "mild_oath", "religious_origin"],
+      "status": "active"
+    },
+    {
+      "id": 52,
+      "word": "Egads",
+      "era": "Restoration (1670-1800)",
+      "type": "oath",
+      "definition": "A mild oath expressing surprise or alarm. Possibly from 'Ye gods!'",
+      "example": "Egads! The portal to the shadow realm stands open!",
+      "tags": ["surprise", "alarm", "mild_oath"],
+      "status": "active"
+    },
+    {
+      "id": 53,
+      "word": "Odds bodkins",
+      "era": "Shakespearean (1590-1700)",
+      "type": "oath",
+      "definition": "A mild oath meaning 'God's little body.' Expression of surprise.",
+      "example": "Odds bodkins! The ancient runes have begun to glow!",
+      "tags": ["surprise", "mild_oath", "religious_origin"],
+      "status": "active"
+    },
+    {
+      "id": 54,
+      "word": "Alackaday",
+      "era": "Middle English (1400-1700)",
+      "type": "interjection",
+      "definition": "An expression of sorrow or regret. Intensified form of 'alack.'",
+      "example": "Alackaday! The last of the ancient dragons has fallen!",
+      "tags": ["sorrow", "regret", "intensified"],
+      "status": "active"
+    },
+    {
+      "id": 55,
+      "word": "Nay",
+      "era": "Old English (800-1650)",
+      "type": "adverb",
+      "definition": "No; not only that, but also. Stronger than simple 'no.'",
+      "example": "Will you surrender? Nay, we shall fight to the last!",
+      "tags": ["negation", "emphasis", "strong_refusal"],
+      "status": "active"
+    },
+    {
+      "id": 56,
+      "word": "Verily",
+      "era": "Middle English (1300-1650)",
+      "type": "adverb",
+      "definition": "Truly; certainly; indeed.",
+      "example": "Verily, the ancient magic flows through this sacred grove.",
+      "tags": ["truth", "certainty", "emphasis"],
+      "status": "active"
+    },
+    {
+      "id": 57,
+      "word": "Ere",
+      "era": "Old English (800-1700)",
+      "type": "preposition",
+      "definition": "Before (in time). Often poetic.",
+      "example": "We must reach the citadel ere the moon sets.",
+      "tags": ["time", "before", "poetic"],
+      "status": "active"
+    },
+    {
+      "id": 58,
+      "word": "Whence",
+      "era": "Middle English (1200-1800)",
+      "type": "adverb",
+      "definition": "From what place or source. (Not 'from whence' - that's redundant)",
+      "example": "Whence comes this terrible curse upon our land?",
+      "tags": ["source", "origin", "formal"],
+      "status": "active"
+    },
+    {
+      "id": 59,
+      "word": "Whither",
+      "era": "Old English (800-1800)",
+      "type": "adverb",
+      "definition": "To what place or state; where to.",
+      "example": "Whither shall we flee when the darkness comes?",
+      "tags": ["destination", "direction", "formal"],
+      "status": "active"
+    },
+    {
+      "id": 60,
+      "word": "Wherefore",
+      "era": "Middle English (1300-1700)",
+      "type": "adverb",
+      "definition": "Why; for what reason. (Not 'where' - that's a common mistake)",
+      "example": "Wherefore do the ancient spirits refuse to answer our summons?",
+      "tags": ["reason", "why", "formal", "misunderstood"],
+      "status": "active"
+    },
+    {
+      "id": 61,
+      "word": "Cock's blood",
+      "era": "Tudor (1500-1650)",
+      "type": "oath",
+      "definition": "A strong oath expressing anger or surprise. Euphemism for 'God's blood.'",
+      "example": "Cock's blood! The enemy has breached our defenses!",
+      "tags": ["anger", "strong_oath", "euphemism"],
+      "status": "active"
+    },
+    {
+      "id": 62,
+      "word": "Marry, gup",
+      "era": "Tudor (1500-1650)",
+      "type": "interjection",
+      "definition": "An expression of scornful dismissal. 'Get up/away with that nonsense!'",
+      "example": "Peace with the orcs? Marry, gup with such foolishness!",
+      "tags": ["dismissal", "scorn", "rejection"],
+      "status": "active"
+    },
+    {
+      "id": 63,
+      "word": "Tush",
+      "era": "Shakespearean (1550-1700)",
+      "type": "interjection",
+      "definition": "An expression of disapproval or impatience. 'Nonsense!'",
+      "example": "Tush! Your fears of the forest spirits are childish.",
+      "tags": ["disapproval", "impatience", "dismissal"],
+      "status": "active"
+    },
+    {
+      "id": 64,
+      "word": "Pish",
+      "era": "Shakespearean (1590-1700)",
+      "type": "interjection",
+      "definition": "An exclamation of contempt or impatience.",
+      "example": "Pish! The demons fear cold iron, nothing more.",
+      "tags": ["contempt", "impatience", "dismissal"],
+      "status": "active"
+    },
+    {
+      "id": 65,
+      "word": "Marry trap",
+      "era": "Tudor (1500-1650)",
+      "type": "interjection",
+      "definition": "An expression of triumphant discovery. 'Aha! Caught you!'",
+      "example": "Marry trap! I knew the traitor would reveal himself!",
+      "tags": ["discovery", "triumph", "gotcha"],
+      "status": "active"
+    },
+    {
+      "id": 66,
+      "word": "Saving your presence",
+      "era": "Medieval (1400-1700)",
+      "type": "phrase",
+      "definition": "With all due respect; begging your pardon (before saying something potentially offensive).",
+      "example": "Saving your presence, my lord, but your plan is doomed to fail.",
+      "tags": ["politeness", "courtly", "preface"],
+      "status": "active"
+    },
+    {
+      "id": 67,
+      "word": "An it please you",
+      "era": "Middle English (1400-1650)",
+      "type": "phrase",
+      "definition": "If it please you; with your permission. Very formal request.",
+      "example": "An it please you, my lady, I would speak of the prophecy.",
+      "tags": ["permission", "formal", "courtly"],
+      "status": "active"
+    },
+    {
+      "id": 68,
+      "word": "Alms",
+      "era": "Middle English (1000-1800)",
+      "type": "noun",
+      "definition": "Charitable donations, especially to the poor. Often used in requests.",
+      "example": "Alms for the families whose homes the dragon destroyed, good sir.",
+      "tags": ["charity", "donations", "religious"],
+      "status": "active"
+    },
+    {
+      "id": 69,
+      "word": "Betimes",
+      "era": "Middle English (1300-1700)",
+      "type": "adverb",
+      "definition": "Early; in good time; soon.",
+      "example": "We must depart betimes if we're to reach the sanctuary by dawn.",
+      "tags": ["time", "early", "promptness"],
+      "status": "active"
+    },
+    {
+      "id": 70,
+      "word": "Withal",
+      "era": "Middle English (1200-1700)",
+      "type": "adverb",
+      "definition": "In addition; moreover; nevertheless.",
+      "example": "The sword is ancient, yet sharp withal.",
+      "tags": ["addition", "moreover", "formal"],
+      "status": "active"
+    },
+    {
+      "id": 71,
+      "word": "The real McCoy",
+      "era": "NYC Early 1900s (1900-1920)",
+      "type": "idiom",
+      "definition": "The genuine article; something authentic. Popularized in NYC boxing circles.",
+      "example": "This ancient artifact is the real McCoy, not another forgery.",
+      "tags": ["authentic", "genuine", "nyc", "boxing"],
+      "status": "active"
+    },
+    {
+      "id": 72,
+      "word": "Scram",
+      "era": "NYC 1920s (1920-1940)",
+      "type": "verb",
+      "definition": "Get lost; leave quickly. NYC street slang that spread nationwide.",
+      "example": "Scram before the night watch discovers our meeting!",
+      "tags": ["departure", "street_slang", "nyc", "command"],
+      "status": "active"
+    },
+    {
+      "id": 73,
+      "word": "On the lam",
+      "era": "NYC Criminal (1900-1950)",
+      "type": "idiom",
+      "definition": "Fleeing from the law; in hiding from authorities. NYC underworld slang.",
+      "example": "The rogue wizard has been on the lam since the Council's warrant.",
+      "tags": ["fleeing", "criminal", "hiding", "nyc"],
+      "status": "active"
+    },
+    {
+      "id": 74,
+      "word": "Wise guy",
+      "era": "NYC 1920s (1920-1960)",
+      "type": "noun",
+      "definition": "A smart aleck or know-it-all; also NYC slang for mobster.",
+      "example": "Don't be such a wise guy about the ancient prophecies.",
+      "tags": ["sarcasm", "smart_aleck", "nyc", "mobster"],
+      "status": "active"
+    },
+    {
+      "id": 75,
+      "word": "Fuhgeddaboudit",
+      "era": "NYC Italian-American (1950-present)",
+      "type": "interjection",
+      "definition": "Forget about it. Dismissive NYC expression meaning 'no way' or 'impossible.'",
+      "example": "Negotiate with the Shadow Court? Fuhgeddaboudit!",
+      "tags": ["dismissal", "impossible", "nyc", "italian_american"],
+      "status": "active"
+    },
+    {
+      "id": 76,
+      "word": "Schmuck",
+      "era": "NYC Yiddish (1920-present)",
+      "type": "noun",
+      "definition": "A foolish or contemptible person. Yiddish term common in NYC.",
+      "example": "What schmuck left the magical wards unguarded?",
+      "tags": ["fool", "contemptible", "yiddish", "nyc"],
+      "status": "active"
+    },
+    {
+      "id": 77,
+      "word": "Schlep",
+      "era": "NYC Yiddish (1920-present)",
+      "type": "verb",
+      "definition": "To carry or drag something with effort; to travel laboriously.",
+      "example": "We had to schlep these heavy spell components across half the city.",
+      "tags": ["carry", "effort", "travel", "yiddish"],
+      "status": "active"
+    },
+    {
+      "id": 78,
+      "word": "Schmaltz",
+      "era": "NYC Yiddish (1930-present)",
+      "type": "noun",
+      "definition": "Excessive sentimentality. Literally 'fat' in Yiddish.",
+      "example": "The bard's tale was pure schmaltz, but the audience loved it.",
+      "tags": ["sentimental", "excessive", "yiddish", "performance"],
+      "status": "active"
+    },
+    {
+      "id": 79,
+      "word": "Chutzpah",
+      "era": "NYC Yiddish (1930-present)",
+      "type": "noun",
+      "definition": "Audacious nerve or shameless boldness.",
+      "example": "It takes real chutzpah to challenge the High Mage directly.",
+      "tags": ["boldness", "nerve", "audacity", "yiddish"],
+      "status": "active"
+    },
+    {
+      "id": 80,
+      "word": "Kibitz",
+      "era": "NYC Yiddish (1920-present)",
+      "type": "verb",
+      "definition": "To offer unwanted advice or commentary, especially as a spectator.",
+      "example": "Stop kibitzing and let the war council make their decision!",
+      "tags": ["advice", "commentary", "unwanted", "yiddish"],
+      "status": "active"
+    },
+    {
+      "id": 81,
+      "word": "Bumping gums",
+      "era": "NYC 1940s (1940-1960)",
+      "type": "idiom",
+      "definition": "Talking without saying anything meaningful; idle chatter.",
+      "example": "Enough bumping gums - what's your actual plan?",
+      "tags": ["talking", "meaningless", "chatter", "nyc"],
+      "status": "active"
+    },
+    {
+      "id": 82,
+      "word": "Hotsy-totsy",
+      "era": "NYC 1920s (1920-1940)",
+      "type": "adjective",
+      "definition": "Perfect; just fine; satisfactory. NYC Jazz Age expression.",
+      "example": "Everything's hotsy-totsy with the magical defenses.",
+      "tags": ["perfect", "fine", "jazz_age", "nyc"],
+      "status": "active"
+    },
+    {
+      "id": 83,
+      "word": "Putting on the Ritz",
+      "era": "NYC 1920s (1920-1950)",
+      "type": "idiom",
+      "definition": "Dressing up fancy; acting pretentiously. From the Ritz-Carlton hotel.",
+      "example": "The ambassador was really putting on the Ritz for the royal reception.",
+      "tags": ["fancy", "pretentious", "dress_up", "luxury"],
+      "status": "active"
+    },
+    {
+      "id": 84,
+      "word": "Ritzy",
+      "era": "NYC 1920s (1920-present)",
+      "type": "adjective",
+      "definition": "Luxurious; high-class; expensive. From the Ritz-Carlton.",
+      "example": "The wizard's tower was surprisingly ritzy for someone so reclusive.",
+      "tags": ["luxurious", "expensive", "high_class", "nyc"],
+      "status": "active"
+    },
+    {
+      "id": 85,
+      "word": "Big cheese",
+      "era": "NYC 1920s (1920-1950)",
+      "type": "noun",
+      "definition": "An important person; the boss. NYC slang that spread nationwide.",
+      "example": "Who's the big cheese running this magical academy?",
+      "tags": ["important", "boss", "leader", "nyc"],
+      "status": "active"
+    },
+    {
+      "id": 86,
+      "word": "Take a powder",
+      "era": "NYC 1920s (1920-1950)",
+      "type": "idiom",
+      "definition": "To leave quickly; to escape. NYC criminal slang.",
+      "example": "When the dragon appeared, half the army took a powder.",
+      "tags": ["escape", "leave_quickly", "criminal_slang", "nyc"],
+      "status": "active"
+    },
+    {
+      "id": 87,
+      "word": "Coffin nail",
+      "era": "NYC 1920s (1920-1960)",
+      "type": "noun",
+      "definition": "A cigarette. Dark humor about smoking's health effects.",
+      "example": "The detective lit another coffin nail while pondering the mystery.",
+      "tags": ["cigarette", "dark_humor", "smoking", "health"],
+      "status": "active"
+    },
+    {
+      "id": 88,
+      "word": "Speakeasy",
+      "era": "NYC Prohibition (1920-1933)",
+      "type": "noun",
+      "definition": "An illegal bar during Prohibition. 'Speak easy' to avoid detection.",
+      "example": "The mages' gathering felt like an old speakeasy - hidden and secretive.",
+      "tags": ["illegal", "bar", "prohibition", "hidden"],
+      "status": "active"
+    },
+    {
+      "id": 89,
+      "word": "Baloney",
+      "era": "NYC 1920s (1920-present)",
+      "type": "noun",
+      "definition": "Nonsense; foolish talk. From bologna sausage, implying something cheap/fake.",
+      "example": "Your explanation about 'natural' demon summoning is pure baloney!",
+      "tags": ["nonsense", "foolish", "fake", "dismissal"],
+      "status": "active"
+    },
+    {
+      "id": 90,
+      "word": "Spill the beans",
+      "era": "NYC Early 1900s (1900-present)",
+      "type": "idiom",
+      "definition": "Reveal a secret; tell the truth. Possibly from ancient Greek voting with beans.",
+      "example": "Come on, spill the beans about what really happened in the vault.",
+      "tags": ["reveal", "secret", "truth", "confession"],
+      "status": "active"
+    },
+    {
+      "id": 91,
+      "word": "The cat's pajamas",
+      "era": "NYC 1920s (1920-1940)",
+      "type": "idiom",
+      "definition": "Something wonderful or remarkable. Part of 1920s animal-clothing slang trend.",
+      "example": "This new healing potion is the cat's pajamas!",
+      "tags": ["wonderful", "remarkable", "1920s", "animals"],
+      "status": "active"
+    },
+    {
+      "id": 92,
+      "word": "Swell",
+      "era": "NYC 1930s (1930-1950)",
+      "type": "adjective",
+      "definition": "Excellent; wonderful; fashionable. NYC high society term.",
+      "example": "That's a swell idea for infiltrating the enemy fortress.",
+      "tags": ["excellent", "wonderful", "fashionable", "society"],
+      "status": "active"
+    },
+    {
+      "id": 93,
+      "word": "Nifty",
+      "era": "NYC 1860s (1860-present)",
+      "type": "adjective",
+      "definition": "Clever; stylish; excellent. Originally NYC theatrical slang.",
+      "example": "That's a nifty trick with the levitation spell.",
+      "tags": ["clever", "stylish", "excellent", "theatrical"],
+      "status": "active"
+    },
+    {
+      "id": 94,
+      "word": "Mazuma",
+      "era": "NYC Yiddish (1900-1960)",
+      "type": "noun",
+      "definition": "Money; cash. Yiddish slang common in NYC.",
+      "example": "How much mazuma do we need for those rare spell components?",
+      "tags": ["money", "cash", "yiddish", "slang"],
+      "status": "active"
+    },
+    {
+      "id": 95,
+      "word": "Ritzy",
+      "era": "NYC 1920s (1920-present)",
+      "type": "adjective",
+      "definition": "Luxurious; high-class; expensive. From the Ritz-Carlton.",
+      "example": "The wizard's tower was surprisingly ritzy for someone so reclusive.",
+      "tags": ["luxurious", "expensive", "high_class", "hotels"],
+      "status": "active"
+    }
+  ]
+}
